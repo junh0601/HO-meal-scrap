@@ -12,7 +12,7 @@ from datetime import datetime, timedelta
 
 
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
-START_URL = "https://puls.pulmuone.com/plurestaurant/"
+START_URL = "https://puls2.pulmuone.com/"
 STORE_NAME = "한화오션"
 
 
@@ -35,15 +35,21 @@ def get_menu_page(playwright):
         page.locator("#dvStore").click()
         page.locator("#pul-inStoreFind").fill(STORE_NAME)
         page.locator("#pul-imStoreFind").click()
-        page.locator("#pul-dvPopStoreListWrapper > div").filter(
-            has_text=STORE_NAME
-        ).first.click()
-        page.wait_for_url("**/main_home.php", timeout=30_000)
-        popup_close = page.locator("#dvHomePopClose")
-        if popup_close.count() and popup_close.is_visible():
-            popup_close.click()
-        page.locator("#top-quickMenuMeal").evaluate("element => element.click()")
-        page.wait_for_url("**/today.php", timeout=30_000)
+        stores = page.locator("div[name='pul-dvStoreList']:visible").filter(
+            has_text=re.compile(rf"^\s*{re.escape(STORE_NAME)}\s*$")
+        )
+        stores.first.wait_for(state="visible", timeout=30_000)
+        if stores.count() != 1:
+            raise ValueError(f"{STORE_NAME}: 일치하는 사업장이 여러 개입니다.")
+        stores.click()
+        page.wait_for_url(re.compile(r"/(?:main_home|today)\.php(?:\?.*)?$"),
+                          timeout=30_000)
+        if "/main_home.php" in page.url:
+            popup_close = page.locator("#dvHomePopClose")
+            if popup_close.count() and popup_close.is_visible():
+                popup_close.click()
+            page.locator("#top-quickMenuMeal").evaluate("element => element.click()")
+            page.wait_for_url("**/today.php", timeout=30_000)
         page.locator("#dvPageMove").wait_for(state="visible", timeout=30_000)
         page.wait_for_timeout(1_000)
         page.locator("#dvPageMove").click()
@@ -60,21 +66,46 @@ def get_menu_page(playwright):
 
 def query_menu(page, request_id, endpoint, params):
     """사이트가 사용하는 읽기 전용 식단 조회를 호출한다."""
-    response = page.evaluate("""args => new Promise((resolve, reject) => {
-        const timer = setTimeout(() => reject(new Error('식단 조회 시간 초과')), 30000);
-        common.serTransaction({requestId:args.id, requestUrl:args.url,
-            requestFormId:'frmWeek', requestParam:args.params},
-            (id, code, data) => {clearTimeout(timer); resolve({code,data});});
-    })""", {"id": request_id, "url": endpoint, "params": params})
-    if response["code"] != 1 or not isinstance(response["data"], dict):
-        raise RuntimeError(f"식단 조회 실패: {response}")
-    return response["data"]
+    response = page.evaluate("""async args => {
+        const controller = new AbortController();
+        const timer = setTimeout(() => controller.abort(), 30000);
+        try {
+            const result = await fetch(args.url, {
+                method: 'POST',
+                credentials: 'same-origin',
+                signal: controller.signal,
+                headers: {'Content-Type': 'application/x-www-form-urlencoded; charset=UTF-8'},
+                body: new URLSearchParams({
+                    requestId: args.id,
+                    requestUrl: args.url,
+                    requestMode: '1',
+                    requestParam: JSON.stringify(args.params)
+                })
+            });
+            if (!result.ok) throw new Error('식단 조회 HTTP ' + result.status);
+            const body = await result.text();
+            if (!body.trim()) throw new Error('식단 서버가 빈 응답을 반환했습니다.');
+            try {
+                return JSON.parse(body);
+            } catch {
+                throw new Error('식단 서버 응답이 JSON 형식이 아닙니다.');
+            }
+        } finally {
+            clearTimeout(timer);
+        }
+    }""", {"id": request_id, "url": endpoint, "params": params})
+    if not isinstance(response, dict):
+        raise RuntimeError("식단 서버 응답 구조가 올바르지 않습니다.")
+    return response
 
 
 def number_or_none(value):
     if value is None or str(value).strip() == "":
         return None
-    return float(str(value).replace(",", ""))
+    normalized = str(value).replace(",", "").strip()
+    if not re.fullmatch(r"\d+(?:\.\d+)?", normalized):
+        return None
+    return float(normalized)
 
 
 def collect_with_nutrition(page):
@@ -101,7 +132,8 @@ def collect_with_nutrition(page):
                         "srchMenuDay": row[2], "srchTimeCd": row[11],
                         "srchShopCd": row[13]})
                 nutrients = detail.get("data") or []
-                items = [{"name": clean_text(n[7]), "kcal": number_or_none(n[8])}
+                items = [{"name": clean_text(n[7]), "kcal": number_or_none(n[8]),
+                          "kcal_text": str(n[8]).strip() if n[8] is not None else None}
                          for n in nutrients if n[7] is not None]
                 site_total = number_or_none(nutrients[0][1]) if nutrients else None
                 complete = bool(items) and all(n["kcal"] is not None for n in items)
