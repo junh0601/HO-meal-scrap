@@ -1,96 +1,6 @@
 {
-  "collected_at": "2026-12-31T14:52:12.908646+09:00",
+  "collected_at": "2027-01-01T10:49:00.527478+09:00",
   "welliv": [
-    {
-      "date": "12/31 (목)",
-      "time": "아침",
-      "menu": {
-        "A(한식)": [
-          "콩나물해장국(114Kcal)",
-          "쌀밥/현미밥(403Kcal)",
-          "알어묵볶음(93Kcal)",
-          "깻잎양념무침(84Kcal)",
-          "배추김치(58Kcal)",
-          "맛김(봉)(10Kcal)"
-        ],
-        "건강식": [
-          "샐러드채소+드레싱(12Kcal)",
-          "참기름+고추장+누룽지죽"
-        ],
-        "B(간편식)": [
-          "야채라면(1609Kcal)",
-          "쌀밥/현미밥(403Kcal)",
-          "삶은계란(90Kcal)",
-          "단무지/배추김치(41Kcal)",
-          "음료(609Kcal)"
-        ],
-        "C(선식)": [
-          "선식(3종/택1)(444Kcal)",
-          "바나나(154Kcal)",
-          "삶은계란(90Kcal)",
-          "우유/두유(택1)(159Kcal)"
-        ]
-      }
-    },
-    {
-      "date": "12/31 (목)",
-      "time": "점심",
-      "menu": {
-        "A(한식)": [
-          "짬뽕국밥(123Kcal)",
-          "쌀밥/현미밥(465Kcal)",
-          "동그랑땡굴소스조림(367Kcal)",
-          "짜장소스(231Kcal)",
-          "오이탕탕이(39Kcal)",
-          "배추김치(58Kcal)"
-        ],
-        "C(분식)": [
-          "오색잔치국수(833Kcal)",
-          "쌀밥(분식)(248Kcal)",
-          "동그랑땡굴소스조림(367Kcal)",
-          "단무지/배추김치(41Kcal)"
-        ],
-        "B(일품식)": [
-          "게맛살푸팟퐁커리(567Kcal)",
-          "미역국(16Kcal)",
-          "동그랑땡굴소스조림(367Kcal)",
-          "오이탕탕이(39Kcal)",
-          "배추김치(58Kcal)"
-        ],
-        "건강식": [
-          "숙주나물(38Kcal)",
-          "열무김치(80Kcal)",
-          "참기름+고추장+누룽지죽"
-        ],
-        "TakeOut(샐러드)": [
-          "벌집소시지샐러드(697Kcal)",
-          "견과류(73Kcal)",
-          "음료(7종/택1)(349Kcal)"
-        ],
-        "TakeOut(컵밥)": [
-          "돈육필라프컵밥(1202Kcal)",
-          "미역국(16Kcal)",
-          "음료(7종/택1)(349Kcal)"
-        ]
-      }
-    },
-    {
-      "date": "12/31 (목)",
-      "time": "저녁",
-      "menu": {
-        "A(한식)": [
-          "돈육두루치기(476Kcal)",
-          "쌀밥/현미밥(465Kcal)",
-          "파계란국(61Kcal)",
-          "양배추/쌈장(104Kcal)",
-          "적채파겉절이(38Kcal)",
-          "깍두기(28Kcal)"
-        ],
-        "건강식": [
-          "참기름+고추장+누룽지죽"
-        ]
-      }
-    },
     {
       "date": "01/01 (금)",
       "time": "아침",
@@ -175,449 +85,52 @@
           "삶은계란(98Kcal)"
         ]
       }
+    },
+    {
+      "date": "01/03 (일)",
+      "time": "아침",
+      "menu": {
+        "A(한식)": [
+          "닭개장(102Kcal)",
+          "쌀밥/현미밥(403Kcal)",
+          "햄감자채볶음(178Kcal)",
+          "호박나물(49Kcal)",
+          "배추김치(29Kcal)",
+          "맛김(봉)(10Kcal)"
+        ]
+      }
+    },
+    {
+      "date": "01/03 (일)",
+      "time": "점심",
+      "menu": {
+        "A(한식)": [
+          "훈제오리볶음(306Kcal)",
+          "쌀밥/현미밥(465Kcal)",
+          "북어포국(73Kcal)",
+          "마늘쫑무침(125Kcal)",
+          "양파장아찌(85Kcal)",
+          "배추김치(29Kcal)"
+        ]
+      }
+    },
+    {
+      "date": "01/03 (일)",
+      "time": "저녁",
+      "menu": {
+        "A(한식)": [
+          "고등어무조림(508Kcal)",
+          "쌀밥/현미밥(465Kcal)",
+          "수제비국(174Kcal)",
+          "다시마채무침(42Kcal)",
+          "시금치나물(46Kcal)",
+          "배추김치(29Kcal)",
+          "삶은계란(98Kcal)"
+        ]
+      }
     }
   ],
   "pulmuone": [
-    {
-      "date": "2026-12-31",
-      "time": "아침",
-      "menu": {
-        "A Corner (한식)": [
-          "참치김치찌개",
-          "쌀밥/현미밥100％",
-          "스크램블에그",
-          "버섯야채초무침",
-          "도시락김",
-          "깍두기",
-          "떠먹는요거트"
-        ],
-        "B Corner (일품/양식)": [
-          "콩나물라면",
-          "쌀밥",
-          "단무지",
-          "포기김치",
-          "바나나",
-          "떠먹는요거트"
-        ],
-        "C Corner (선식)": [
-          "선식+우유 or 두유 - 택1개",
-          "바나나",
-          "삶은계란",
-          "떠먹는요거트"
-        ]
-      },
-      "nutrition": [
-        {
-          "corner": "A Corner (한식)",
-          "menu_name": "참치김치찌개",
-          "items": [
-            {
-              "name": "참치김치찌개",
-              "kcal": 350.0,
-              "kcal_text": "350"
-            },
-            {
-              "name": "쌀밥/현미밥100％",
-              "kcal": 414.0,
-              "kcal_text": "414"
-            },
-            {
-              "name": "스크램블에그",
-              "kcal": 250.0,
-              "kcal_text": "250"
-            },
-            {
-              "name": "버섯야채초무침",
-              "kcal": 80.0,
-              "kcal_text": "80"
-            },
-            {
-              "name": "도시락김",
-              "kcal": 12.0,
-              "kcal_text": "12"
-            },
-            {
-              "name": "깍두기",
-              "kcal": 40.0,
-              "kcal_text": "40"
-            },
-            {
-              "name": "떠먹는요거트",
-              "kcal": 194.0,
-              "kcal_text": "194"
-            }
-          ],
-          "site_total_kcal": null,
-          "items_sum_kcal": 1340.0,
-          "total_kcal": 1340.0,
-          "total_source": "items_sum",
-          "status": "available"
-        },
-        {
-          "corner": "B Corner (일품/양식)",
-          "menu_name": "콩나물라면",
-          "items": [
-            {
-              "name": "콩나물라면",
-              "kcal": 610.0,
-              "kcal_text": "610"
-            },
-            {
-              "name": "쌀밥",
-              "kcal": 345.0,
-              "kcal_text": "345"
-            },
-            {
-              "name": "단무지",
-              "kcal": 10.0,
-              "kcal_text": "10"
-            },
-            {
-              "name": "포기김치",
-              "kcal": 40.0,
-              "kcal_text": "40"
-            },
-            {
-              "name": "바나나",
-              "kcal": 63.0,
-              "kcal_text": "63"
-            },
-            {
-              "name": "떠먹는요거트",
-              "kcal": 194.0,
-              "kcal_text": "194"
-            }
-          ],
-          "site_total_kcal": null,
-          "items_sum_kcal": 1262.0,
-          "total_kcal": 1262.0,
-          "total_source": "items_sum",
-          "status": "available"
-        },
-        {
-          "corner": "C Corner (선식)",
-          "menu_name": "선식 3종 택1",
-          "items": [
-            {
-              "name": "선식+우유 or 두유 - 택1개",
-              "kcal": null,
-              "kcal_text": "200/120"
-            },
-            {
-              "name": "바나나",
-              "kcal": 58.0,
-              "kcal_text": "58"
-            },
-            {
-              "name": "삶은계란",
-              "kcal": 63.0,
-              "kcal_text": "63"
-            },
-            {
-              "name": "떠먹는요거트",
-              "kcal": 194.0,
-              "kcal_text": "194"
-            }
-          ],
-          "site_total_kcal": null,
-          "items_sum_kcal": null,
-          "total_kcal": null,
-          "total_source": null,
-          "status": "available"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-31",
-      "time": "점심",
-      "menu": {
-        "A Corner (한식)": [
-          "매운돈육장조림",
-          "쌀밥/현미밥100％",
-          "시금치된장국",
-          "옥수수콘샐러드",
-          "우엉조림",
-          "포기김치"
-        ],
-        "B Corner (일품/양식)": [
-          "등심돈까스＆소스",
-          "쌀밥",
-          "크림스프",
-          "옥수수콘샐러드",
-          "오이피클",
-          "포기김치"
-        ],
-        "C Corner (분식)": [
-          "어묵꼬치우동",
-          "쌀밥",
-          "짜조롤＆칠리소스",
-          "단무지",
-          "포기김치"
-        ],
-        "TAKE OUT": [
-          "★미운영 식당：GBS★",
-          "메인)치킨텐더샐러드",
-          "메인)신라면＆치킨마요데리야끼삼각김밥",
-          "메인)올바른스팸마요＆김치반반김밥",
-          "메인)어니언참치샐러드샌드위치",
-          "사이드)구운계란",
-          "사이드)맥스봉매콤불고기핫바",
-          "사이드)요거톡",
-          "음료)아임리얼오렌지",
-          "음료)액티비아,플레인",
-          "음료)얼티브프로틴밤맛",
-          "음료)게토레이제로펫"
-        ]
-      },
-      "nutrition": [
-        {
-          "corner": "A Corner (한식)",
-          "menu_name": "매운돈육장조림",
-          "items": [
-            {
-              "name": "매운돈육장조림",
-              "kcal": 550.0,
-              "kcal_text": "550"
-            },
-            {
-              "name": "쌀밥/현미밥100％",
-              "kcal": 414.0,
-              "kcal_text": "414"
-            },
-            {
-              "name": "시금치된장국",
-              "kcal": 51.0,
-              "kcal_text": "51"
-            },
-            {
-              "name": "옥수수콘샐러드",
-              "kcal": 210.0,
-              "kcal_text": "210"
-            },
-            {
-              "name": "우엉조림",
-              "kcal": 95.0,
-              "kcal_text": "95"
-            },
-            {
-              "name": "포기김치",
-              "kcal": 40.0,
-              "kcal_text": "40"
-            }
-          ],
-          "site_total_kcal": null,
-          "items_sum_kcal": 1360.0,
-          "total_kcal": 1360.0,
-          "total_source": "items_sum",
-          "status": "available"
-        },
-        {
-          "corner": "B Corner (일품/양식)",
-          "menu_name": "등심돈까스",
-          "items": [
-            {
-              "name": "등심돈까스＆소스",
-              "kcal": 485.0,
-              "kcal_text": "485"
-            },
-            {
-              "name": "쌀밥",
-              "kcal": 345.0,
-              "kcal_text": "345"
-            },
-            {
-              "name": "크림스프",
-              "kcal": 87.0,
-              "kcal_text": "87"
-            },
-            {
-              "name": "옥수수콘샐러드",
-              "kcal": 210.0,
-              "kcal_text": "210"
-            },
-            {
-              "name": "오이피클",
-              "kcal": 50.0,
-              "kcal_text": "50"
-            },
-            {
-              "name": "포기김치",
-              "kcal": 40.0,
-              "kcal_text": "40"
-            }
-          ],
-          "site_total_kcal": null,
-          "items_sum_kcal": 1217.0,
-          "total_kcal": 1217.0,
-          "total_source": "items_sum",
-          "status": "available"
-        },
-        {
-          "corner": "C Corner (분식)",
-          "menu_name": "어묵꼬치우동",
-          "items": [
-            {
-              "name": "어묵꼬치우동",
-              "kcal": 570.0,
-              "kcal_text": "570"
-            },
-            {
-              "name": "쌀밥",
-              "kcal": 345.0,
-              "kcal_text": "345"
-            },
-            {
-              "name": "짜조롤＆칠리소스",
-              "kcal": 290.0,
-              "kcal_text": "290"
-            },
-            {
-              "name": "단무지",
-              "kcal": 10.0,
-              "kcal_text": "10"
-            },
-            {
-              "name": "포기김치",
-              "kcal": 40.0,
-              "kcal_text": "40"
-            }
-          ],
-          "site_total_kcal": null,
-          "items_sum_kcal": 1255.0,
-          "total_kcal": 1255.0,
-          "total_source": "items_sum",
-          "status": "available"
-        },
-        {
-          "corner": "TAKE OUT",
-          "menu_name": "TAKE OUT",
-          "items": [
-            {
-              "name": "★미운영 식당：GBS★",
-              "kcal": null,
-              "kcal_text": null
-            },
-            {
-              "name": "메인)치킨텐더샐러드",
-              "kcal": 851.0,
-              "kcal_text": "851"
-            },
-            {
-              "name": "메인)신라면＆치킨마요데리야끼삼각김밥",
-              "kcal": null,
-              "kcal_text": null
-            },
-            {
-              "name": "메인)올바른스팸마요＆김치반반김밥",
-              "kcal": null,
-              "kcal_text": null
-            },
-            {
-              "name": "메인)어니언참치샐러드샌드위치",
-              "kcal": null,
-              "kcal_text": null
-            },
-            {
-              "name": "사이드)구운계란",
-              "kcal": null,
-              "kcal_text": null
-            },
-            {
-              "name": "사이드)맥스봉매콤불고기핫바",
-              "kcal": null,
-              "kcal_text": null
-            },
-            {
-              "name": "사이드)요거톡",
-              "kcal": null,
-              "kcal_text": null
-            },
-            {
-              "name": "음료)아임리얼오렌지",
-              "kcal": null,
-              "kcal_text": null
-            },
-            {
-              "name": "음료)액티비아,플레인",
-              "kcal": null,
-              "kcal_text": null
-            },
-            {
-              "name": "음료)얼티브프로틴밤맛",
-              "kcal": null,
-              "kcal_text": null
-            },
-            {
-              "name": "음료)게토레이제로펫",
-              "kcal": null,
-              "kcal_text": null
-            }
-          ],
-          "site_total_kcal": null,
-          "items_sum_kcal": null,
-          "total_kcal": null,
-          "total_source": null,
-          "status": "available"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-31",
-      "time": "저녁",
-      "menu": {
-        "A Corner (한식)": [
-          "순대콩나물찜",
-          "쌀밥/현미밥100％",
-          "두부새우젓국",
-          "야채튀김＆초간장",
-          "열무나물",
-          "포기김치"
-        ]
-      },
-      "nutrition": [
-        {
-          "corner": "A Corner (한식)",
-          "menu_name": "순대콩나물찜",
-          "items": [
-            {
-              "name": "순대콩나물찜",
-              "kcal": null,
-              "kcal_text": "열무나물"
-            },
-            {
-              "name": "쌀밥/현미밥100％",
-              "kcal": 414.0,
-              "kcal_text": "414"
-            },
-            {
-              "name": "두부새우젓국",
-              "kcal": 93.0,
-              "kcal_text": "93"
-            },
-            {
-              "name": "야채튀김＆초간장",
-              "kcal": 200.0,
-              "kcal_text": "200"
-            },
-            {
-              "name": "열무나물",
-              "kcal": 16.0,
-              "kcal_text": "16"
-            },
-            {
-              "name": "포기김치",
-              "kcal": 40.0,
-              "kcal_text": "40"
-            }
-          ],
-          "site_total_kcal": null,
-          "items_sum_kcal": null,
-          "total_kcal": null,
-          "total_source": null,
-          "status": "available"
-        }
-      ]
-    },
     {
       "date": "2027-01-01",
       "time": "아침",
@@ -2185,6 +1698,452 @@
           "site_total_kcal": null,
           "items_sum_kcal": 950.0,
           "total_kcal": 950.0,
+          "total_source": "items_sum",
+          "status": "available"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-07",
+      "time": "아침",
+      "menu": {
+        "A Corner (한식)": [
+          "떡만두국"
+        ],
+        "B Corner (일품/양식)": [
+          "콩나물라면"
+        ],
+        "C Corner (선식)": [
+          "선식 3종 택1"
+        ]
+      },
+      "nutrition": [
+        {
+          "corner": "A Corner (한식)",
+          "menu_name": "떡만두국",
+          "items": [
+            {
+              "name": "떡만두국",
+              "kcal": 450.0,
+              "kcal_text": "450"
+            },
+            {
+              "name": "쌀밥/현미밥100％",
+              "kcal": 414.0,
+              "kcal_text": "414"
+            },
+            {
+              "name": "맛살감자채볶음",
+              "kcal": 200.0,
+              "kcal_text": "200"
+            },
+            {
+              "name": "열무나물",
+              "kcal": 16.0,
+              "kcal_text": "16"
+            },
+            {
+              "name": "도시락김",
+              "kcal": 12.0,
+              "kcal_text": "12"
+            },
+            {
+              "name": "깍두기",
+              "kcal": 40.0,
+              "kcal_text": "40"
+            },
+            {
+              "name": "떠먹는요거트",
+              "kcal": 194.0,
+              "kcal_text": "194"
+            }
+          ],
+          "site_total_kcal": null,
+          "items_sum_kcal": 1326.0,
+          "total_kcal": 1326.0,
+          "total_source": "items_sum",
+          "status": "available"
+        },
+        {
+          "corner": "B Corner (일품/양식)",
+          "menu_name": "콩나물라면",
+          "items": [
+            {
+              "name": "콩나물라면",
+              "kcal": 610.0,
+              "kcal_text": "610"
+            },
+            {
+              "name": "쌀밥",
+              "kcal": 345.0,
+              "kcal_text": "345"
+            },
+            {
+              "name": "단무지",
+              "kcal": 10.0,
+              "kcal_text": "10"
+            },
+            {
+              "name": "포기김치",
+              "kcal": 40.0,
+              "kcal_text": "40"
+            },
+            {
+              "name": "삶은계란",
+              "kcal": 63.0,
+              "kcal_text": "63"
+            },
+            {
+              "name": "떠먹는요거트",
+              "kcal": 194.0,
+              "kcal_text": "194"
+            }
+          ],
+          "site_total_kcal": null,
+          "items_sum_kcal": 1262.0,
+          "total_kcal": 1262.0,
+          "total_source": "items_sum",
+          "status": "available"
+        },
+        {
+          "corner": "C Corner (선식)",
+          "menu_name": "선식 3종 택1",
+          "items": [
+            {
+              "name": "선식+우유 or 두유 - 택1개",
+              "kcal": null,
+              "kcal_text": "200/120"
+            },
+            {
+              "name": "바나나",
+              "kcal": 58.0,
+              "kcal_text": "58"
+            },
+            {
+              "name": "삶은계란",
+              "kcal": 63.0,
+              "kcal_text": "63"
+            },
+            {
+              "name": "떠먹는요거트",
+              "kcal": 194.0,
+              "kcal_text": "194"
+            }
+          ],
+          "site_total_kcal": null,
+          "items_sum_kcal": null,
+          "total_kcal": null,
+          "total_source": null,
+          "status": "available"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-07",
+      "time": "점심",
+      "menu": {
+        "A Corner (한식)": [
+          "홍초간장찜닭"
+        ],
+        "B Corner (일품/양식)": [
+          "치킨카레라이스"
+        ],
+        "C Corner (분식)": [
+          "비빔쫄면"
+        ],
+        "TAKE OUT": [
+          "★미운영 식당：GBS★",
+          "메인)숯불베지샐러드",
+          "메인)무파마＆참치마요삼각김밥",
+          "메인)올바른베이컨참치마요김밥",
+          "메인)에그치즈샌드위치",
+          "사이드)구운계란",
+          "사이드)스위트마운틴바나나",
+          "사이드)요거톡",
+          "음료)아임리얼 과채케일키위",
+          "음료)액티비아,딸기",
+          "음료)덴마크얼라이브오렌지",
+          "음료)덴마크미숫미숫우유"
+        ]
+      },
+      "nutrition": [
+        {
+          "corner": "A Corner (한식)",
+          "menu_name": "홍초간장찜닭",
+          "items": [
+            {
+              "name": "홍초간장찜닭",
+              "kcal": 530.0,
+              "kcal_text": "530"
+            },
+            {
+              "name": "쌀밥/현미밥100％",
+              "kcal": 414.0,
+              "kcal_text": "414"
+            },
+            {
+              "name": "계란파국",
+              "kcal": 35.0,
+              "kcal_text": "35"
+            },
+            {
+              "name": "충무식어묵무침",
+              "kcal": 126.0,
+              "kcal_text": "126"
+            },
+            {
+              "name": "다시마채젓갈무침",
+              "kcal": 45.0,
+              "kcal_text": "45"
+            },
+            {
+              "name": "포기김치",
+              "kcal": 40.0,
+              "kcal_text": "40"
+            }
+          ],
+          "site_total_kcal": null,
+          "items_sum_kcal": 1190.0,
+          "total_kcal": 1190.0,
+          "total_source": "items_sum",
+          "status": "available"
+        },
+        {
+          "corner": "B Corner (일품/양식)",
+          "menu_name": "치킨카레라이스",
+          "items": [
+            {
+              "name": "치킨카레라이스",
+              "kcal": 580.0,
+              "kcal_text": "580"
+            },
+            {
+              "name": "계란파국",
+              "kcal": 35.0,
+              "kcal_text": "35"
+            },
+            {
+              "name": "유자핫도그＆케첩",
+              "kcal": 220.0,
+              "kcal_text": "220"
+            },
+            {
+              "name": "다시마채젓갈무침",
+              "kcal": 45.0,
+              "kcal_text": "45"
+            },
+            {
+              "name": "포기김치",
+              "kcal": 40.0,
+              "kcal_text": "40"
+            }
+          ],
+          "site_total_kcal": null,
+          "items_sum_kcal": 920.0,
+          "total_kcal": 920.0,
+          "total_source": "items_sum",
+          "status": "available"
+        },
+        {
+          "corner": "C Corner (분식)",
+          "menu_name": "비빔쫄면",
+          "items": [
+            {
+              "name": "비빔쫄면",
+              "kcal": 635.0,
+              "kcal_text": "635"
+            },
+            {
+              "name": "쌀밥",
+              "kcal": 414.0,
+              "kcal_text": "414"
+            },
+            {
+              "name": "계란파국",
+              "kcal": 100.0,
+              "kcal_text": "100"
+            },
+            {
+              "name": "유자핫도그＆케첩",
+              "kcal": 220.0,
+              "kcal_text": "220"
+            },
+            {
+              "name": "단무지",
+              "kcal": 10.0,
+              "kcal_text": "10"
+            },
+            {
+              "name": "포기김치",
+              "kcal": 40.0,
+              "kcal_text": "40"
+            }
+          ],
+          "site_total_kcal": null,
+          "items_sum_kcal": 1419.0,
+          "total_kcal": 1419.0,
+          "total_source": "items_sum",
+          "status": "available"
+        },
+        {
+          "corner": "TAKE OUT",
+          "menu_name": "TAKE OUT",
+          "items": [
+            {
+              "name": "★미운영 식당：GBS★",
+              "kcal": null,
+              "kcal_text": null
+            },
+            {
+              "name": "메인)숯불베지샐러드",
+              "kcal": 763.0,
+              "kcal_text": "763"
+            },
+            {
+              "name": "메인)무파마＆참치마요삼각김밥",
+              "kcal": null,
+              "kcal_text": null
+            },
+            {
+              "name": "메인)올바른베이컨참치마요김밥",
+              "kcal": null,
+              "kcal_text": null
+            },
+            {
+              "name": "메인)에그치즈샌드위치",
+              "kcal": null,
+              "kcal_text": null
+            },
+            {
+              "name": "사이드)구운계란",
+              "kcal": null,
+              "kcal_text": null
+            },
+            {
+              "name": "사이드)스위트마운틴바나나",
+              "kcal": null,
+              "kcal_text": null
+            },
+            {
+              "name": "사이드)요거톡",
+              "kcal": null,
+              "kcal_text": null
+            },
+            {
+              "name": "음료)아임리얼 과채케일키위",
+              "kcal": null,
+              "kcal_text": null
+            },
+            {
+              "name": "음료)액티비아,딸기",
+              "kcal": null,
+              "kcal_text": null
+            },
+            {
+              "name": "음료)덴마크얼라이브오렌지",
+              "kcal": null,
+              "kcal_text": null
+            },
+            {
+              "name": "음료)덴마크미숫미숫우유",
+              "kcal": null,
+              "kcal_text": null
+            }
+          ],
+          "site_total_kcal": null,
+          "items_sum_kcal": null,
+          "total_kcal": null,
+          "total_source": null,
+          "status": "available"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-07",
+      "time": "저녁",
+      "menu": {
+        "A Corner (한식)": [
+          "코다리무조림"
+        ],
+        "B Corner (일품/양식)": [
+          "새우볶음밥"
+        ]
+      },
+      "nutrition": [
+        {
+          "corner": "A Corner (한식)",
+          "menu_name": "코다리무조림",
+          "items": [
+            {
+              "name": "코다리무조림",
+              "kcal": 380.0,
+              "kcal_text": "380"
+            },
+            {
+              "name": "쌀밥/현미밥100％",
+              "kcal": 414.0,
+              "kcal_text": "414"
+            },
+            {
+              "name": "배추된장국",
+              "kcal": 70.0,
+              "kcal_text": "70"
+            },
+            {
+              "name": "감자곤약조림",
+              "kcal": 180.0,
+              "kcal_text": "180"
+            },
+            {
+              "name": "청경채겉절이",
+              "kcal": 35.0,
+              "kcal_text": "35"
+            },
+            {
+              "name": "포기김치",
+              "kcal": 40.0,
+              "kcal_text": "40"
+            }
+          ],
+          "site_total_kcal": null,
+          "items_sum_kcal": 1119.0,
+          "total_kcal": 1119.0,
+          "total_source": "items_sum",
+          "status": "available"
+        },
+        {
+          "corner": "B Corner (일품/양식)",
+          "menu_name": "새우볶음밥",
+          "items": [
+            {
+              "name": "새우볶음밥",
+              "kcal": 680.0,
+              "kcal_text": "680"
+            },
+            {
+              "name": "배추된장국",
+              "kcal": 70.0,
+              "kcal_text": "70"
+            },
+            {
+              "name": "미트볼푸실리파스타",
+              "kcal": 450.0,
+              "kcal_text": "450"
+            },
+            {
+              "name": "양파고추피클",
+              "kcal": 50.0,
+              "kcal_text": "50"
+            },
+            {
+              "name": "포기김치",
+              "kcal": 40.0,
+              "kcal_text": "40"
+            }
+          ],
+          "site_total_kcal": null,
+          "items_sum_kcal": 1290.0,
+          "total_kcal": 1290.0,
           "total_source": "items_sum",
           "status": "available"
         }
